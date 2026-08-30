@@ -1,0 +1,131 @@
+Daily Kitchen and Specialty Coffee Brewing Guide
+=================================================
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SPECIALTY COFFEE — PREPARATION STANDARDS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+POUR OVER (V60, Chemex, Kalita Wave)
+- Golden ratio: 1:16 (coffee to water by weight). For a 300ml cup, use 18.5g of medium-coarse ground coffee. For a 500ml brew, scale to 31g coffee and 500ml water.
+- Water temperature: 92°C–94°C. Below 90°C results in under-extraction (sour, thin). Above 96°C risks over-extraction (bitter, astringent). Use a gooseneck kettle for precise pour control.
+- Bloom (pre-infusion): Pour 2–3x the coffee weight in water (40–55ml for 18.5g) in a slow spiral starting from the center. Wait 30–45 seconds. Bloom releases CO2 trapped in fresh coffee (degassing), which would otherwise interfere with even extraction.
+- Total brew time target: 3:00–4:00 minutes depending on grind size. If brewing too fast, grind finer. If too slow, grind coarser.
+- Always pre-rinse the paper filter with hot water before adding grounds. This removes the papery taste and preheats the vessel below.
+- For Chemex, use medium-coarse grind and a 1:15 ratio due to the thicker filter's slower flow rate.
+- Grinder recommendation: Burr grinders (conical or flat) produce uniform particle size far superior to blade grinders. Uniform grind = even extraction = better flavor.
+
+ESPRESSO
+- Dose: 18g of finely ground coffee in the portafilter (standard double basket).
+- Yield: Target 1:2 ratio — 18g in → 36g liquid espresso out. Weigh the output, not volume, since crema distorts volume measurements.
+- Extraction time: 25–30 seconds from the moment pump activates. Shorter pulls (under 20s) taste sour and under-extracted. Longer (over 35s) taste bitter and over-extracted.
+- Dial-in process: Taste first. If too sour, grind finer or increase dose. If too bitter, grind coarser or reduce dose. Adjust only one variable at a time.
+- Tamping pressure: Apply 15–20kg of even, level pressure. Uneven tamp causes channeling — water takes the path of least resistance, leaving parts under-extracted.
+- Machine warm-up: Allow 20–30 minutes for the machine to reach full thermal stability. Flush the group head before each shot.
+- Keep the portafilter in the group head when not in use to maintain puck temperature.
+
+FRENCH PRESS
+- Ratio: 1:15 (coarse grind). For a 350ml press, use 23g of coffee.
+- Water at 93°C. Pour all water at once and stir gently to wet all grounds.
+- Steep time: 4 minutes. Do not agitate during steeping.
+- Press slowly and steadily over 20–30 seconds. Serve immediately — leaving coffee in contact with grounds after pressing causes over-extraction and bitterness.
+- For cleaner cup: after pressing, pour into a carafe rather than leaving in the press.
+
+COLD BREW
+- Ratio: 1:8 for a concentrate (dilute 1:1 before drinking) or 1:12 for ready-to-drink.
+- Use coarse grind. Steep at room temperature for 12 hours or in the refrigerator for 18–24 hours.
+- Longer steep = stronger but not necessarily more bitter, since cold water extracts fewer bitter compounds.
+- Filter through a fine mesh strainer lined with a paper filter for a clean, sediment-free result.
+- Cold brew concentrate lasts up to 14 days refrigerated. Ready-to-drink lasts 7 days.
+
+AEROPRESS
+- Inverted method ratio: 1:10 to 1:15 (15–17g coffee, 150–200ml water). Shorter and more concentrated than pour over.
+- Water temperature: 80°C–90°C for lighter roasts, 85°C–95°C for darker roasts.
+- Steep time: 1–2 minutes. Plunge slowly over 20–30 seconds.
+- Fine-medium grind works well. Aeropress is forgiving — use it to experiment with grind size, temperature, and steep time freely.
+- Rinse the paper micro-filter before use to eliminate paper taste.
+
+COFFEE STORAGE
+- Store whole beans in an airtight, opaque container at room temperature. Refrigerators introduce moisture; freezers work only if beans are vacuum-sealed.
+- Grind immediately before brewing. Pre-ground coffee goes stale within 30 minutes of grinding.
+- Optimal freshness window: 7–21 days after the roast date. Most specialty roasters print the roast date on the bag. Avoid beans past 30 days from roast.
+- CO2 degassing valves on bags are one-way — they let gas out but don't allow air in. They are important during the first 3 days post-roast.
+
+MILK AND ALTERNATIVES
+- For steamed milk: heat to 60°C–65°C. Above 70°C, the proteins break down and sweetness diminishes. Use a thermometer until you can judge by touch (too hot to hold the pitcher comfortably = around 65°C).
+- Latte art requires microfoam: fine, velvety texture with no large bubbles. Keep the steam wand just below the milk surface for most of the steaming process; introduce air only in the first 3–5 seconds.
+- Oat milk steams well and produces decent latte art. Use barista-grade oat milk (higher fat/starch content). Almond milk tends to separate when steamed.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+POULTRY MEAL PREP — EFFICIENT COOKING METHODS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+OVEN BAG WHOLE CHICKEN
+- Place the seasoned whole chicken inside an oven bag (fırın torbası). Make 3–4 small holes on top of the bag with a toothpick to let steam escape safely.
+- Bake in a preheated oven at 180°C for 60–70 minutes for a 1.2–1.5kg chicken. For a 2kg chicken, allow 80–90 minutes.
+- To test doneness: pierce the thickest part of the thigh — juices should run clear, or use a thermometer reaching 75°C internal temperature.
+- The bag traps steam, keeping the chicken exceptionally juicy. The skin will not crisp inside the bag. For crispy skin, cut the bag open for the last 15 minutes.
+- Season generously before bagging: rub with butter or olive oil, salt, black pepper, garlic powder, paprika, dried thyme, and lemon zest. Place garlic cloves and a halved lemon inside the cavity.
+- Let rest 10 minutes before carving. Resting allows juices to redistribute evenly.
+
+5-DAY HIGH-PROTEIN MEAL PREP
+- Dice 1.5kg chicken breast into 2cm cubes. Pat dry with paper towels before cooking — surface moisture prevents proper browning.
+- Heat 2 tbsp olive oil in a wide pan over medium-high heat until shimmering. Sauté chicken in a single layer — do not crowd. Cook in two batches if needed. Browning (Maillard reaction) adds flavor.
+- Season: garlic powder (1 tsp), paprika (1 tsp), black pepper (1/2 tsp), salt (1 tsp), optional cumin (1/2 tsp). Add seasoning after the first flip for best adhesion.
+- Divide evenly into 5 airtight glass containers (300g chicken per container).
+- Pair with: 80g dry basmati rice per container (cooks to ~240g). Cook rice with a bay leaf and 1/4 tsp turmeric for flavor.
+- Add steamed broccoli, cucumber, or cherry tomatoes to complete the macros.
+- Refrigerator storage: up to 4 days. Freezer: up to 2 months. Freeze in separate containers if prepping more than 4 days ahead.
+- Reheat in microwave at 70% power with a damp paper towel over the container to prevent drying out.
+
+CHICKEN MARINADE GUIDE
+- Lemon-herb: olive oil, lemon juice, garlic, thyme, rosemary, salt. Minimum 30 minutes, ideal 4 hours. Do not marinate longer than 24 hours — acid denatures protein and makes chicken mushy.
+- Yogurt-based (Turkish style): full-fat yogurt, garlic, lemon, paprika, cumin, salt. The yogurt tenderizes through enzymes, not acid. Safe to marinate 8–24 hours. Ideal for grilling — yogurt coating prevents charring.
+- Soy-ginger: low-sodium soy sauce, sesame oil, fresh ginger, garlic, honey. 2–4 hours. Add cornstarch to the marinade for a better sear.
+- Always marinate in the refrigerator, not at room temperature.
+
+CHICKEN COOKING METHODS COMPARED
+- Pan-sear: High heat, minimal oil, 5–7 minutes per side for boneless breast. Best for single servings and quick meals. Rest 3–5 minutes.
+- Oven roast: 200°C, 20–25 minutes for boneless breast (brush with oil). Consistent, hands-off cooking for large batches.
+- Poaching: Simmer in lightly salted water with aromatics (bay leaf, peppercorns, onion) at 80°C — do not boil. Produces very tender, moist chicken ideal for shredding. Pull when internal temp hits 75°C.
+- Air fryer: 190°C, 12–15 minutes for breast. Excellent skin-on thighs at 180°C for 18–20 minutes. Minimal oil needed.
+- Sous vide: 63°C for 1.5–4 hours produces the most consistently juicy chicken breast. Finish with a 60-second sear for color. Requires an immersion circulator.
+
+FOOD SAFETY RULES
+- Refrigerate raw chicken within 2 hours of purchase (1 hour if ambient temperature exceeds 32°C).
+- Raw chicken must reach 75°C internal temperature throughout to be safe. Use a probe thermometer.
+- Never rinse raw chicken in the sink — splashing water spreads bacteria up to 1 meter.
+- Use a dedicated cutting board for raw poultry. Wash with hot soapy water or dishwasher after each use.
+- Cooked chicken is safe refrigerated for 4 days. If you cannot consume by day 4, freeze on day 1 or 2.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+GENERAL KITCHEN TIPS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+KNIFE SKILLS
+- A sharp knife is safer than a dull one — it requires less force and provides more control. Hone your knife with a honing rod before each session and sharpen with a whetstone every 3–6 months depending on use.
+- The pinch grip (index finger and thumb pinch the blade base, other fingers wrap the handle) gives better control than a full handle grip.
+- The claw grip (fingertips curled under, knuckle guides the blade) protects fingers when dicing and slicing.
+
+MISE EN PLACE
+- Prepare and measure all ingredients before cooking begins. Professional kitchens run on this principle. It prevents forgetting ingredients mid-recipe, reduces stress, and allows you to focus on technique.
+- Set up separate small bowls for spices and aromatics you'll add at different stages.
+
+SEASONING FUNDAMENTALS
+- Salt enhances flavor by suppressing bitterness and amplifying other tastes. Season in layers — at the start of cooking, during, and at the end.
+- Acid (lemon, vinegar) brightens and balances dishes. Add a small squeeze at the end of cooking if something tastes flat.
+- Fat carries flavor. A small amount of butter or good olive oil at the finish of a sauce or soup adds depth.
+- Taste as you cook. Recipes are guides, not exact formulas — your palate is the final arbiter.
+
+OIL SELECTION
+- Olive oil (extra virgin): Best cold or for low-medium heat cooking (up to 190°C). Ideal for dressings, dipping, and finishing.
+- Refined sunflower or rapeseed oil: High smoke point (220°C+), neutral flavor. Ideal for frying, searing, and roasting at high heat.
+- Sesame oil (toasted): Extremely aromatic, used only as a flavor finisher in Asian dishes. Never for cooking — burns immediately.
+- Butter: Smoke point around 150°C for regular, 250°C for clarified (ghee). Add to pan with oil to raise smoke point and add flavor.
+
+REFRIGERATOR ORGANIZATION
+- Store raw meats on the lowest shelf to prevent drip contamination onto other foods.
+- Keep cooked and ready-to-eat foods on upper shelves.
+- Maintain refrigerator temperature at 0°C–4°C. Check with a dedicated refrigerator thermometer.
+- The door is the warmest area — store condiments there, not dairy or eggs.

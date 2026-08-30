@@ -1,0 +1,29 @@
+Household Logistics and Advanced Domestic Pet Care Guide
+
+FELINE NUTRITION AND DIETARY STANDARDS
+Kitten Development Requirements:
+- Rapidly growing kittens require specialized, nutrient-dense dry formulas rich in high-quality proteins and essential fats. Ensure the formula contains adequate taurine, DHA, and EPA to support critical heart, vision, and cognitive brain development during the first 12 months.
+- Portions must be carefully measured and distributed across 3 to 4 small meals daily to prevent rapid ingestion, structural digestive issues, and unnecessary stomach distension.
+
+Adult Cat Protein Toggling:
+- For adult and adolescent cats, prioritize high-protein wet and dry food variants primarily built on beef-based protein profiles to support lean muscle maintenance and mimic natural carnivorous dietary habits. 
+- Avoid formulas heavily reliant on carbohydrate fillers like corn, wheat, or soy, which can trigger glucose spikes and long-term metabolic lethargy. Always ensure a clean, separate water source or running cat fountain is accessible to prevent renal complications.
+
+CAT LITTER MANAGEMENT AND HYGIENE PROTOCOLS
+Odor Control and Substrate Selection:
+- Utilize premium clumping bentonite or alternative fine-grain substrates enhanced with active carbon or natural lavender extracts. Active carbon serves as a highly efficient porous trap that cross-links and neutralizes ammonia molecules at a microscopic level, while lavender elements provide non-disruptive sensory masking.
+
+Maintenance and Deep Sanitation Cycles:
+- Execute mechanical scooping of the litter box at least twice daily to maintain strict domestic hygiene and prevent feline behavioral issues related to litter rejection.
+- Perform a complete substrate replacement once every two weeks. During this cycle, empty the entire tray and sanitize the basin using pet-safe, completely unscented or mildly formulated soaps. Avoid harsh chemical cleaners like bleach or ammonia, which can severely disrupt a cat's highly sensitive olfactory system.
+
+SMART HOME WORKSTATION AND DISPLAY CONFIGURATIONS
+Smart Monitor Optimization and Multi-Input Routing:
+- When implementing an advanced smart monitor (such as systems running Tizen OS or equivalent multi-functional display architectures) within a compact 1+1 apartment workspace layout, establish a dual-purpose infrastructure.
+- Route the primary hardware development machine exclusively through a dedicated high-speed HDMI or USB-C input interface to act as a clean, high-resolution desktop extension for coding, compilation, and systems architecture tasks.
+- Utilize the monitor's native smart operating system applications independently for streaming, entertainment, or background monitoring cycles. This segregation eliminates the need to run heavy entertainment apps directly on the workstation environment, thereby freeing up local RAM and CPU cycles for critical engineering workloads.
+
+APARTMENT LOGISTICS AND UTILITY MANAGEMENT
+Compact Infrastructure Operations:
+- Managing a 1+1 zero-entry or standard apartment layout requires rigorous space-saving logistics and structural organization to keep living areas and dedicated development workstations fluidly separated.
+- Ensure localized utility subscriptions—including regional electricity provision (Enerjisa) and domestic water infrastructure (ASKİ)—are metered and monitored systematically to prevent service latency or sudden operational disruptions within the home server or development pipeline. Maintain digital transaction records to trace consumption baselines per quarter.

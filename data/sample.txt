@@ -1,0 +1,15 @@
+Yapay Zeka Sistemlerinde Edge Computing ve Lokal Modellerin Yükselişi
+
+Son yıllarda bulut tabanlı büyük dil modelleri (LLM'ler) teknoloji dünyasını domine etse de, bu durum yavaş yavaş değişmektedir. İnternet bağlantısı gerektiren, yüksek gecikme (latency) sürelerine sahip ve veri gizliliği konusunda soru işaretleri barındıran bulut çözümleri, yerini giderek "Edge AI" yani uç cihazlarda çalışan yapay zeka modellerine bırakmaktadır.
+
+Microsoft Foundry Local, tam olarak bu ihtiyacı karşılamak üzere tasarlanmış uçtan uca bir yerel yapay zeka çözümüdür. Geliştiricilere, ağır ve maliyetli bulut altyapılarına ihtiyaç duymadan, doğrudan kullanıcının kendi cihazında çalışan optimize edilmiş modeller sunar.
+
+Yerel modellerin en büyük avantajlarından biri veri güvenliği ve gizliliğidir. Özellikle sağlık, finans veya kişisel verilerin işlendiği kurumsal projelerde, verilerin dışarıdaki bir sunucuya gönderilmesi büyük riskler taşır. Foundry Local gibi sistemler sayesinde, tüm Retrieval-Augmented Generation (RAG) süreçleri ve veri işleme adımları tamamen kapalı devre bir ağda veya çevrimdışı bir bilgisayarda gerçekleştirilebilir.
+
+Bir diğer kritik avantaj ise hız ve düşük gecikmedir. Bulut sistemlerinde, kullanıcının sorduğu bir sorunun sunucuya iletilmesi, orada işlenmesi ve cevabın geri dönmesi bazen saniyeler alabilir. Oysa cihazın kendi işlemcisini kullanan lokal modeller, ağ gecikmesini sıfıra indirerek çok daha akıcı yanıtlar üretebilir.
+
+Maliyet optimizasyonu da göz ardı edilemeyecek bir faktördür. Bulut tabanlı API'ler kullanım başına veya token başına ücretlendirilir. Kullanıcı sayısı ve işlem hacmi arttıkça bu maliyetler eksponansiyel olarak büyür. Yerel modeller ise bir kez cihaza indirildikten sonra internet bağlantısı dahi olmadan çalıştırılabilir.
+
+Geliştirici ekosistemi açısından bakıldığında, Foundry Local SDK'sı Python gibi popüler dillerle tam entegre çalışır. Bu sayede, elinizdeki bir metin belgesini SQLite gibi hafif bir veritabanında saklayıp, vektör araması (vector search) ile sadece saniyeler içinde analiz edebilirsiniz.
+
+Sonuç olarak, çevrimdışı çalışabilen RAG sistemleri, yazılım dünyasında yeni bir standart oluşturmaktadır. Hem son kullanıcıya güven veren hem de geliştiriciye esneklik sağlayan bu mimari, geleceğin akıllı asistanlarının temelini atacaktır.

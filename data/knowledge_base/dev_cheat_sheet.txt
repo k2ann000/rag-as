@@ -1,0 +1,286 @@
+Git and Backend Developer Core Reference Guide
+==============================================
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+GIT VERSION CONTROL — ESSENTIAL COMMANDS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+COMMIT MANAGEMENT
+- Undo last commit keeping changes staged:     git reset --soft HEAD~1
+- Undo last commit keeping changes unstaged:   git reset --mixed HEAD~1
+- Undo last commit and discard all changes:    git reset --hard HEAD~1
+- Amend the last commit message:               git commit --amend -m "new message"
+- Amend last commit without changing message:  git commit --amend --no-edit
+
+BRANCH OPERATIONS
+- Create and switch to a new branch:           git checkout -b feature/my-feature
+- Create branch from a specific commit:        git checkout -b hotfix abc1234
+- Rename current branch:                       git branch -m new-branch-name
+- Delete a local branch:                       git branch -d branch-name
+- Force delete an unmerged branch:             git branch -D branch-name
+- Delete a remote branch:                      git push origin --delete branch-name
+- List all branches (local and remote):        git branch -a
+
+SYNCING WITH REMOTE
+- Force pull discarding all local changes:     git fetch --all && git reset --hard origin/main
+- Pull with rebase instead of merge:           git pull --rebase origin main
+- Push and set upstream tracking:              git push -u origin feature/my-feature
+- Fetch all remotes without merging:           git fetch --all --prune
+
+STASH OPERATIONS
+- Save current uncommitted changes:            git stash push -m "WIP: description"
+- List all stashed entries:                    git stash list
+- Apply most recent stash and keep it:         git stash apply
+- Apply and remove most recent stash:          git stash pop
+- Apply a specific stash by index:             git stash apply stash@{2}
+- Drop a specific stash:                       git stash drop stash@{1}
+- Clear all stashes:                           git stash clear
+
+CLEANING AND MAINTENANCE
+- Clean untracked files and directories:       git clean -fd
+- Dry-run clean (preview what will be removed):git clean -nfd
+- Clean also ignored files (use with caution): git clean -fdx
+- Garbage collect and prune stale references:  git gc --prune=now
+
+HISTORY AND INSPECTION
+- Pretty single-line log with graph:           git log --oneline --graph --all
+- Show changes in a specific commit:           git show abc1234
+- Search commit messages:                      git log --grep="login bug"
+- Find which commit introduced a line:         git blame -L 10,25 src/MyFile.cs
+- Compare two branches:                        git diff main..feature/my-feature
+
+CHERRY-PICK AND REBASE
+- Cherry-pick a single commit to current branch: git cherry-pick abc1234
+- Cherry-pick a range of commits:              git cherry-pick abc1234^..def5678
+- Interactive rebase last 4 commits:           git rebase -i HEAD~4
+- Abort an in-progress rebase:                 git rebase --abort
+- Continue rebase after resolving conflicts:   git rebase --continue
+
+TAGGING
+- Create a lightweight tag:                    git tag v1.0.0
+- Create an annotated tag with message:        git tag -a v1.0.0 -m "Release 1.0.0"
+- Push all tags to remote:                     git push origin --tags
+- Delete a local tag:                          git tag -d v1.0.0
+- Delete a remote tag:                         git push origin --delete v1.0.0
+
+.GITIGNORE BEST PRACTICES
+- Always add bin/, obj/, .vs/, *.user, and *.suo for .NET projects to avoid committing build artifacts.
+- Add appsettings.Development.json if it contains local secrets, and rely on appsettings.json as the template.
+- Use gitignore.io (toptal.com/developers/gitignore) to auto-generate templates for your tech stack.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ASP.NET CORE — PRACTICES AND PATTERNS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+DEPENDENCY INJECTION LIFETIMES
+- Transient: A new instance is created every time the service is requested. Use for lightweight, stateless services that can be safely instantiated frequently (e.g., validators, formatters). Over-using Transient for heavy objects degrades performance.
+- Scoped: A single instance is created per HTTP request and shared within that request's scope. This is the most common lifetime for database contexts and services that need per-request consistency (e.g., DbContext, Unit of Work). Never inject a Scoped service into a Singleton.
+- Singleton: One instance lives for the entire application lifetime. Use only for truly shared, thread-safe state (e.g., configuration wrappers, in-memory caches, HttpClient factories). Injecting Scoped or Transient services into a Singleton is a "captive dependency" bug that causes hard-to-trace errors.
+
+MIDDLEWARE PIPELINE ORDER MATTERS
+The order in which you call app.Use...() in Program.cs is critical. The recommended order is:
+  1. app.UseExceptionHandler() or app.UseDeveloperExceptionPage()
+  2. app.UseHttpsRedirection()
+  3. app.UseStaticFiles()
+  4. app.UseRouting()
+  5. app.UseCors()
+  6. app.UseAuthentication()
+  7. app.UseAuthorization()
+  8. app.MapControllers()
+Placing Authorization before Authentication will silently break auth flows.
+
+MINIMAL API vs CONTROLLER-BASED
+- Minimal APIs (app.MapGet, app.MapPost, etc.) are ideal for microservices, simple endpoints, and scenarios where you want minimal ceremony. They have lower overhead and are more testable with fewer abstractions.
+- Controller-based APIs are better for large teams, complex routing needs, built-in model validation via [ApiController], and when you need action filters or resource filters to reduce cross-cutting code.
+- You can mix both in the same application.
+
+CONFIGURATION AND SECRETS
+- appsettings.json holds default configuration. appsettings.{Environment}.json overrides values per environment.
+- Never store passwords or API keys in appsettings.json committed to source control. Use dotnet user-secrets for local development: `dotnet user-secrets set "ConnectionStrings:Default" "..."`.
+- In production, use environment variables or a secrets manager (Azure Key Vault, AWS Secrets Manager, HashiCorp Vault).
+- Access typed configuration via Options Pattern: services.Configure<MySettings>(config.GetSection("MySettings")) then inject IOptions<MySettings>.
+
+EXCEPTION HANDLING
+- Use a global exception handler middleware or ProblemDetails middleware (ASP.NET Core 7+) to ensure all unhandled exceptions return a consistent, RFC 7807-compliant JSON response.
+- Add app.UseExceptionHandler("/error") or app.UseExceptionHandler(opt => opt.UseMiddleware<ErrorHandlerMiddleware>()) at the very top of the pipeline.
+- Never return raw exception stack traces in production responses — they leak implementation details.
+
+RESPONSE CACHING
+- Add [ResponseCache(Duration = 60)] to controller actions for simple HTTP cache headers.
+- For output caching (server-side), use app.UseOutputCache() (ASP.NET Core 7+) with policies: builder.Services.AddOutputCache(opt => opt.AddBasePolicy(p => p.Expire(TimeSpan.FromMinutes(5)))).
+- Cache only idempotent GET endpoints. Never cache responses that contain user-specific data unless you vary by user.
+
+ACTION FILTERS AND ATTRIBUTES
+- Use [ValidateModelState] or rely on [ApiController]'s automatic 400 Bad Request response when ModelState is invalid.
+- Create custom action filters for cross-cutting concerns: audit logging, permission checks, rate limiting wrappers. Keep them focused on a single responsibility.
+- [Produces("application/json")] and [Consumes("application/json")] help Swagger/OpenAPI generate accurate documentation and enforce content negotiation.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ENTITY FRAMEWORK CORE — PATTERNS AND PERFORMANCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+READ VS WRITE QUERIES
+- Always use AsNoTracking() for read-only queries. Tracked entities consume change tracker memory and CPU cycles during SaveChanges(). For a list endpoint reading 200 rows, AsNoTracking() can cut memory usage by 30–60%.
+- Use AsNoTrackingWithIdentityResolution() when your read query involves joins that produce duplicate navigation properties — it deduplicates without the overhead of full tracking.
+- Only use tracked queries (the default) when you intend to modify and save the entity in the same DbContext scope.
+
+LOADING STRATEGIES
+- Eager Loading (Include): Load related data in a single query. Use .Include(x => x.Orders).ThenInclude(o => o.Items) when you know you'll need the related data. Avoid deep chains of includes on wide tables — it can produce massive Cartesian products.
+- Explicit Loading: Load a navigation property later with context.Entry(entity).Collection(x => x.Orders).LoadAsync(). Use when the need for related data is conditional.
+- Lazy Loading: Requires proxies (UseLazyLoadingProxies()) and virtual navigation properties. Avoid in web applications — it triggers N+1 queries silently and is hard to detect without profiling.
+- Projection (Select): The most efficient strategy. Project to a DTO using .Select(x => new OrderDto { ... }) to retrieve only the columns you need. This eliminates both the tracking overhead and unnecessary column reads.
+
+MIGRATIONS
+- Always name migrations descriptively: dotnet ef migrations add AddOrderStatusColumn not AddMigration1.
+- Review the generated migration file before applying. EF can sometimes generate DROP TABLE when it detects a rename instead of a rename operation.
+- In production, never run dotnet ef database update directly. Generate a SQL script: dotnet ef migrations script --idempotent > deploy.sql and review/apply it through your deployment pipeline.
+- Use HasData() in OnModelCreating only for truly static seed data. For environment-specific data, use separate seed scripts.
+
+QUERY OPTIMIZATION TIPS
+- Use .AnyAsync() instead of .CountAsync() > 0 when checking for existence. AnyAsync stops at the first matching row.
+- Prefer .FindAsync(id) over .FirstOrDefaultAsync(x => x.Id == id) when querying by primary key — FindAsync checks the identity cache first and avoids a database round-trip if the entity is already tracked.
+- Use .ExecuteUpdateAsync() and .ExecuteDeleteAsync() (EF Core 7+) for bulk operations instead of loading entities into memory: context.Users.Where(u => u.IsInactive).ExecuteDeleteAsync(). This generates a single SQL DELETE statement.
+- Avoid calling .ToList() mid-query to filter in memory. Let the full predicate execute as SQL.
+
+DBCONTEXT CONFIGURATION
+- Register DbContext as Scoped (the default for AddDbContext). Each HTTP request gets its own DbContext instance, which provides natural Unit of Work boundaries.
+- For background services and long-running workers, use IDbContextFactory<T> to create short-lived DbContext instances manually: var ctx = await factory.CreateDbContextAsync().
+- Connection resiliency: use options.EnableRetryOnFailure() to automatically retry transient SQL failures (connection drops, timeout during lock waits). Critical in cloud environments.
+- Slow query logging: set options.EnableSensitiveDataLogging() and a minimum LogLevel of Warning in development to see generated SQL and parameter values.
+
+CONCURRENCY HANDLING
+- Add a [Timestamp] or [ConcurrencyCheck] property to entities that can be updated by multiple users. EF adds a WHERE clause on SaveChanges to detect concurrent modifications and throws DbUpdateConcurrencyException.
+- Always wrap SaveChanges in a try/catch for DbUpdateConcurrencyException in collaborative editing scenarios and present the conflict to the user.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SQL SERVER — PERFORMANCE AND QUERY DESIGN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+INDEXING STRATEGY
+- Use covered indexes by adding an INCLUDE clause to avoid Key Lookup (or RID Lookup) operations. Example: CREATE INDEX IX_Orders_CustomerId ON Orders(CustomerId) INCLUDE (Status, TotalAmount). Queries filtering on CustomerId and selecting Status/TotalAmount will be fully served by the index without touching the base table.
+- Composite indexes: Column order matters. Put the most selective equality column first, then range columns (dates, amounts). A composite index on (Status, CreatedDate) serves "WHERE Status = 'Active' AND CreatedDate > '2024-01-01'" well, but not "WHERE CreatedDate > '2024-01-01'" alone.
+- Avoid over-indexing on write-heavy tables. Every index must be maintained on INSERT, UPDATE, and DELETE. A table with 15 indexes can be significantly slower on writes than one with 5 well-chosen indexes.
+- Use the Database Engine Tuning Advisor or sys.dm_db_missing_index_details DMV to identify high-impact missing indexes from real workloads.
+
+SELECT BEST PRACTICES
+- Avoid SELECT * in production queries. Always list the specific columns you need. This reduces network payload, prevents unnecessary columns from being read from disk pages, and allows the query optimizer to use covering indexes.
+- Use column aliases to make output readable and to protect against column name changes in the base table: SELECT u.UserId, u.Email AS UserEmail.
+- For TOP queries, always include an ORDER BY — otherwise the database returns an arbitrary subset of rows.
+
+QUERY PATTERNS TO AVOID
+- Avoid functions on indexed columns in WHERE clauses: WHERE YEAR(CreatedDate) = 2024 forces a full scan. Use WHERE CreatedDate >= '2024-01-01' AND CreatedDate < '2025-01-01' instead.
+- Avoid implicit type conversions: WHERE UserCode = 12345 when UserCode is VARCHAR triggers a conversion on every row. Use WHERE UserCode = '12345'.
+- Avoid OR conditions across different columns in joins — they often prevent index seeks. Rewrite as UNION ALL of two queries if performance matters.
+- Avoid correlated subqueries inside SELECT — they execute once per row. Replace with a JOIN or a window function.
+
+TRANSACTIONS AND LOCKING
+- Keep transactions as short as possible. Long-held transactions block readers and writers and increase deadlock risk.
+- Use READ COMMITTED SNAPSHOT ISOLATION (RCSI) at the database level (ALTER DATABASE ... SET READ_COMMITTED_SNAPSHOT ON). This allows readers to see a consistent snapshot without blocking writers, dramatically reducing lock contention in OLTP systems.
+- For batch deletes or updates of large row sets, process in chunks of 1,000–10,000 rows with a WAITFOR DELAY between batches to avoid log file explosion and excessive locking.
+
+EXECUTION PLAN READING
+- Look for Table Scan and Index Scan operators — they indicate full or large range reads. A Seek is almost always better for selective filters.
+- Key Lookup appears when a non-covering index is used and SQL must fetch additional columns from the base table. Fix by adding those columns to the index INCLUDE clause.
+- Sort operators are expensive. If you see a Sort on a column you frequently ORDER BY, consider adding it to the index key.
+- Thick arrows between operators mean large row estimates — verify actual vs estimated row counts. Large discrepancies indicate stale statistics. Run UPDATE STATISTICS tablename.
+
+STORED PROCEDURES AND VIEWS
+- Stored procedures allow plan caching and reduce network round-trips by batching logic server-side. Parameterize all inputs — never concatenate user-supplied values into dynamic SQL.
+- Use WITH (NOLOCK) only when you explicitly accept dirty reads (e.g., dashboards showing approximate counts). Never use it on financial or transactional data.
+- Indexed views (schema-bound views with a unique clustered index) can pre-aggregate data and dramatically speed up reporting queries at the cost of write overhead.
+
+MAINTENANCE
+- Schedule weekly index rebuilds (for heavily fragmented indexes > 30%) and reorganize (for moderately fragmented 10–30%): use sys.dm_db_index_physical_stats to identify candidates.
+- Update statistics after large data loads: UPDATE STATISTICS tablename WITH FULLSCAN.
+- Monitor with sys.dm_exec_query_stats ordered by total_logical_reads or total_elapsed_time to find the most expensive queries in the plan cache.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+REST API DESIGN — BEST PRACTICES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+HTTP METHODS AND STATUS CODES
+- GET: Retrieve a resource or collection. Must be idempotent and safe. Returns 200 OK (collection/single), 404 Not Found.
+- POST: Create a new resource or trigger an action. Returns 201 Created with Location header for new resources, 200 OK for actions, 400 Bad Request for validation errors.
+- PUT: Full update of an existing resource (replace entire body). Returns 200 OK or 204 No Content.
+- PATCH: Partial update of an existing resource. Returns 200 OK or 204 No Content.
+- DELETE: Remove a resource. Returns 204 No Content on success, 404 if not found.
+
+URL DESIGN
+- Use nouns for resources, not verbs: /api/orders not /api/getOrders.
+- Use plural nouns for collections: /api/users, /api/products.
+- Nest resources to express ownership: /api/users/{userId}/orders.
+- Avoid deep nesting beyond two levels. /api/users/{id}/orders/{orderId}/items is borderline — consider /api/order-items?orderId=x.
+- Use kebab-case for multi-word segments: /api/order-items not /api/orderItems or /api/order_items.
+
+VERSIONING
+- Version your API from day one. Three common approaches:
+  a) URL path: /api/v1/users (most visible, easiest to test in browsers)
+  b) Query string: /api/users?api-version=1.0
+  c) Header: Api-Version: 1.0
+- URL path versioning is the most widely adopted for public APIs. Use Microsoft.AspNetCore.Mvc.Versioning package to manage versioning in ASP.NET Core.
+
+PAGINATION
+- Always paginate collection endpoints. Never return unbounded lists. Use cursor-based pagination for high-volume feeds or offset-based for standard UIs.
+- Return pagination metadata: { "data": [...], "total": 450, "page": 2, "pageSize": 20, "totalPages": 23 }.
+- Accept ?page=2&pageSize=20 or ?limit=20&offset=40 query parameters.
+- Set a maximum page size (e.g., 100) server-side and ignore client requests exceeding it.
+
+AUTHENTICATION AND AUTHORIZATION
+- Use JWT Bearer tokens for stateless authentication. Store secrets in Key Vault, not in appsettings.
+- Short-lived access tokens (15 minutes) + refresh tokens stored in HttpOnly cookies minimize exposure if tokens are stolen.
+- Use policy-based authorization (app.AddAuthorization(opt => opt.AddPolicy("AdminOnly", p => p.RequireRole("Admin")))) over role checks in controller code.
+- Always validate the JWT audience and issuer claims to prevent token reuse across services.
+
+ERROR RESPONSES
+- Return RFC 7807 (Problem Details) formatted error responses:
+  { "type": "https://example.com/errors/validation", "title": "Validation failed", "status": 400, "detail": "The 'email' field is required.", "traceId": "..." }
+- Use traceId (correlation ID) in every error response so errors can be traced in logs.
+- Distinguish client errors (4xx) from server errors (5xx) clearly. Do not return 500 for invalid input.
+
+RATE LIMITING
+- Implement rate limiting on all public endpoints. ASP.NET Core 7+ has built-in rate limiting middleware: app.UseRateLimiter().
+- Use sliding window or token bucket algorithms for smooth throttling. Fixed window can cause traffic spikes at window boundaries.
+- Return 429 Too Many Requests with Retry-After header when limits are exceeded.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+C# LANGUAGE — PRACTICAL PATTERNS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+NULL SAFETY
+- Enable nullable reference types project-wide: <Nullable>enable</Nullable> in .csproj. The compiler warns you when you dereference potentially null references.
+- Use null-conditional operator for safe navigation: var city = user?.Address?.City;
+- Use null-coalescing operator for defaults: var name = user?.Name ?? "Anonymous";
+- Prefer record types for immutable data transfer objects — they generate equality, ToString, and deconstruction automatically.
+
+ASYNC/AWAIT BEST PRACTICES
+- Always use async/await all the way down. Avoid .Result or .Wait() on Tasks — they cause deadlocks in ASP.NET Core request contexts.
+- Return Task or Task<T> from async methods. Avoid async void except for event handlers.
+- Use CancellationToken in all I/O-bound async methods and pass it through the call chain. This enables clean cancellation when HTTP requests are abandoned.
+- Use ConfigureAwait(false) in library code (not application code) to avoid capturing the ASP.NET synchronization context unnecessarily.
+- For multiple independent async operations, use Task.WhenAll: var (users, products) = await (GetUsersAsync(), GetProductsAsync()); — not sequential awaits.
+
+LINQ PERFORMANCE
+- Prefer .Where().Select() chains over nested foreach loops for readability, but be aware of multiple enumeration. Call .ToList() or .ToArray() once to materialize a sequence you will iterate multiple times.
+- Avoid .FirstOrDefault(x => x.Id == id) on large in-memory lists — use a Dictionary<int, T> for O(1) lookups.
+- Use .Any() to check for existence and .Count() only when you need the actual number. .Any() short-circuits at the first match.
+
+RECORDS AND PATTERN MATCHING (C# 9+)
+- Use positional records for DTOs: public record CreateOrderRequest(int CustomerId, List<int> ProductIds);
+- Use switch expressions with pattern matching for clean type dispatch:
+  string result = shape switch {
+    Circle c => $"Circle with radius {c.Radius}",
+    Rectangle r => $"Rectangle {r.Width}x{r.Height}",
+    _ => "Unknown shape"
+  };
+- Use property patterns in LINQ: orders.Where(o => o is { Status: "Active", Total: > 100 }).
+
+MEMORY AND PERFORMANCE
+- Use Span<T> and Memory<T> for high-performance buffer manipulation without heap allocation. Useful in parsing and I/O-intensive code.
+- Use StringBuilder for string concatenation in loops. String + string creates a new object every iteration.
+- Use ArrayPool<T>.Shared.Rent(size) for temporary arrays to avoid GC pressure in hot paths.
+- Profile with dotnet-trace or BenchmarkDotNet before optimizing. Premature optimization based on assumptions wastes time.

@@ -1,0 +1,143 @@
+Personal Finance — Trend Analysis and Liquid Asset Management
+==============================================================
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+MONEY MARKET FUNDS (PARA PİYASASI FONLARI)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+WHAT THEY ARE
+- Money market funds (MMFs) are highly liquid, low-risk financial instruments that pool investor capital and invest in short-term, high-quality debt instruments: government treasury bills, commercial paper, repurchase agreements (repo), and certificates of deposit.
+- Unlike standard savings or demand deposit accounts, MMFs typically offer higher yields by investing in overnight or short-term money markets.
+- Interest (return) accrues daily based on current overnight repo rates and interbank lending rates. Returns compound automatically when left invested.
+- In Turkey, tefas.gov.tr or your bank's fund screen shows real-time unit prices and annualized return (yıllık getiri) for all registered money market funds.
+
+LIQUIDITY AND SAFETY
+- Redemptions (selling fund units back to cash) settle same-day or T+1 depending on the fund. This makes MMFs a practical alternative to keeping large cash sums idle in a 0% checking account.
+- They are classified as "low risk" (düşük risk) by SPKK (Turkish Capital Markets Board) and MAS/SPK regulations. They are not deposit-guaranteed (TMSF sigortası yoktur), but the underlying assets (T-bills, repo) are extremely low-risk government instruments.
+- In high-interest-rate environments, MMFs significantly outperform standard savings accounts. In 2023–2024, Turkish MMFs yielded 40–55% annually as the TCMB policy rate climbed to 40–50%.
+
+WHEN TO USE MONEY MARKET FUNDS
+- Emergency fund parking: Keep 3–6 months of expenses in an MMF instead of a checking account. You sacrifice nothing in liquidity while earning daily interest.
+- Short-term savings goals (under 12 months): Down payment savings, vacation fund, large purchase fund. Better yield than a term deposit without locking up your capital.
+- Cash buffer between investments: Waiting for an investment opportunity? Park the cash in an MMF earning daily returns instead of sitting idle.
+- Avoid for: Long-term wealth building (equities outperform over 10+ year periods), inflation hedging (gold/equities are better), or when you need guaranteed capital (Turkish term deposits under TMSF guarantee are technically safer for the guarantee, though practically MMFs are very safe).
+
+HOW TO CALCULATE RETURNS
+- MMF returns are stated as annualized (yıllık) percentages. Daily return = Annual rate / 365.
+- Example: A fund yielding 45% annually earns 45% / 365 = 0.123% per day. On 100,000 TRY that is 123 TRY per day.
+- Most bank apps automatically display how much you've earned since purchase.
+
+FUND SELECTION CRITERIA
+- Compare total expense ratio (yönetim ücreti) — lower is better. Most Turkish MMFs charge 0.10%–0.50% annually.
+- Check AUM (total fund size): Larger funds tend to have better liquidity and stability.
+- Verify the fund is a "Para Piyasası Fonu" (Type B, TEFAS category BPP or similar) not a short-term bond fund, which carries slightly more duration risk.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PRECIOUS METALS — WEALTH PRESERVATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+GOLD AS AN INFLATION HEDGE
+- Gold has historically preserved purchasing power over long time horizons (decades). It does not generate income (no dividends, no interest), so its value comes entirely from price appreciation and its role as a store of value.
+- Gold performs best during periods of high inflation, currency devaluation, and geopolitical uncertainty. In Turkish lira terms, gold has delivered exceptional returns over the past decade due to persistent currency depreciation.
+- Central bank demand, global USD strength, and real interest rates are the primary macro drivers of gold prices. When real interest rates (nominal rate minus inflation) are negative, gold is particularly attractive.
+
+PHYSICAL VS DIGITAL GOLD
+- Physical gold (coins, bars): Tangible asset. No counterparty risk. But involves storage costs, insurance, and buy-sell spreads at jewelry shops (kuyumcu) or banks.
+  - 22-ayar (carat) gold jewelry is common in Turkey but carries workmanship premium (işçilik). For investment, 24-ayar bullion coins (e.g., Cumhuriyet altını) or 24-ayar gold bars are more efficient.
+  - Always verify weight and purity at purchase. Demand a certificate for bars.
+- Digital gold (bank gold account, gold fund, BIST gold ETF): No storage hassle. Tradeable instantly. Subject to platform counterparty risk (bank solvency, technical issues).
+  - Gram altın hesabı (gram gold account) at Turkish banks: Buy/sell at gram gold prices. Spreads are visible — compare across banks.
+  - Gold funds on TEFAS: Expense ratios apply. Price tracks international gold price in TRY. More transparent than bank accounts.
+  - BIST gold ETFs (e.g., GMSTR, ALTIN): Tradeable on stock exchange with brokerage commissions. Highly liquid.
+
+SILVER
+- Silver is more volatile than gold (higher beta). It also has industrial demand (electronics, solar panels, medical equipment), which adds a cyclical component to its price.
+- Silver/gold ratio: Historically, 1 ounce of gold has traded at 50–80 ounces of silver. When the ratio is high (silver is cheap relative to gold), some investors rotate to silver expecting mean reversion.
+- Smaller capital requirement — more accessible for smaller portfolios.
+- Same investment vehicles as gold: physical, bank account, ETF.
+
+SPREAD ANALYSIS
+- The spread is the difference between the buy (alış) and sell (satış) price. It is your immediate cost of entry and exit.
+- Example: If bank buy price for gold is 3,000 TRY/gram and sell price is 2,950 TRY/gram, the spread is 50 TRY/gram or about 1.67%. You start the investment already down 1.67%.
+- Compare spreads across: your bank's app, competing banks, BIST ETFs (which use order book bid/ask), and kuyumcular. BIST ETFs often have the tightest spreads for liquid instruments.
+- For small transactions (under 5 gram), kuyumcu spreads may be worse than bank apps. For large transactions, direct calls to the bank's private banking desk may yield tighter spreads.
+
+PORTFOLIO ALLOCATION GUIDANCE
+- Common allocation: 5–15% of total portfolio in gold for diversification and inflation protection. Higher allocations are reasonable in high-inflation environments like Turkey.
+- Rebalance annually. If gold has appreciated significantly and now represents 25%+ of portfolio, trim back to target weight.
+- Do not hold 100% of savings in gold — it generates no income and can have extended periods of flat or declining prices in real terms.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PERSONAL BUDGETING AND CASH FLOW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+THE 50/30/20 RULE (ADAPTED)
+- 50% of after-tax income to needs: Rent, utilities, groceries, transportation, insurance, minimum debt payments.
+- 30% to wants: Dining out, entertainment, hobbies, shopping, subscriptions.
+- 20% to savings and investment: Emergency fund, retirement, investment accounts, extra debt payments.
+- In high-inflation environments, the 20% savings rate should ideally be invested immediately — cash sitting idle loses real purchasing power daily. Channel savings into MMFs, gold, or index funds promptly.
+
+ZERO-BASED BUDGETING
+- Assign every lira a job at the start of each month: income minus all allocations = zero.
+- Categories: fixed expenses (rent, subscriptions), variable necessities (groceries, utilities), discretionary (eating out, entertainment), savings, investments, sinking funds.
+- Sinking funds: Set aside monthly amounts for irregular large expenses — car maintenance, annual subscriptions, travel. 1/12 of the expected annual cost, set aside monthly.
+
+EMERGENCY FUND
+- Target: 3 months of essential expenses minimum, 6 months recommended. In freelance/gig income situations, aim for 9–12 months.
+- Keep it in a highly liquid, safe vehicle — MMF or savings account. Not in stocks or gold (both can drop sharply exactly when emergencies are most likely).
+- Do not include emergency fund in investment calculations. It is insurance, not investment.
+
+DEBT MANAGEMENT
+- Avalanche method: Pay minimums on all debts, direct all extra payment to the highest-interest debt first. Mathematically optimal — minimizes total interest paid.
+- Snowball method: Pay minimums on all debts, direct all extra to the smallest balance first. Psychologically motivating due to quick wins. Costs slightly more in interest.
+- High-interest consumer debt (credit cards, personal loans above 40% APR) should be prioritized over investment contributions. No investment reliably beats 40–50% guaranteed return from debt elimination.
+- Exception: employer-matched retirement contributions are an immediate 50–100% return — always contribute at least the match percentage before paying down debt.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+INVESTMENT VEHICLES — OVERVIEW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TURKISH STOCK MARKET (BİST)
+- Borsa Istanbul (BİST) provides access to Turkish equities. Open a brokerage account at a licensed aracı kurum (Garanti Yatırım, İş Yatırım, A1 Capital, etc.) to trade.
+- BİST 100 (BIST100) is the benchmark index. BİST 30 tracks the top 30 stocks by market cap and liquidity.
+- Turkish equities have historically beaten inflation in lira terms, but returns in USD or EUR terms have been volatile due to currency depreciation.
+- Dividend yields on Turkish blue chips are often 3–8%, which partially compensates for inflation.
+- Risk: Currency risk, political risk, sector concentration (banking, holding companies dominant).
+
+GLOBAL INDEX FUNDS AND ETFs
+- Turkish residents can access global ETFs through international brokerage accounts (Interactive Brokers, Saxo Bank) or select domestic brokers offering foreign security trading.
+- S&P 500 index funds (e.g., VOO, IVV) provide diversified exposure to 500 largest US companies. Historical long-term return: ~10% annually in USD.
+- Dollar-cost averaging (DCA): Invest a fixed TRY or USD amount at regular intervals (monthly) regardless of price. This reduces the risk of investing a lump sum at a market peak.
+- For Turkish investors, USD-denominated ETFs also provide implicit currency hedge if you expect TRY to continue depreciating.
+
+TURKISH GOVERNMENT BONDS (DEVLETİÇ BORÇLANMA SENETLERİ — DİBS)
+- Fixed-rate bonds (Sabit Faizli Tahvil): Known nominal return. Subject to inflation risk if inflation exceeds the coupon rate.
+- Inflation-indexed bonds (TÜFE'ye Endeksli Tahvil): Coupon and/or principal adjust with CPI (TÜFE). Strong protection in high-inflation environments. Available through Hazine ihalesi or secondary market via your bank.
+- Eurobonds (TRY veya USD cinsinden): Turkish Treasury issues USD/EUR-denominated bonds. Offers yield above US Treasuries with Turkish sovereign credit risk. Available through banks and brokers.
+
+TERM DEPOSITS (VADELI MEVDUAT)
+- Fixed-term savings offering a guaranteed interest rate. Protected by TMSF up to 2 million TRY per depositor per bank.
+- Best for: Capital you will absolutely not need during the term, where certainty of return matters more than potential upside.
+- Compare rates across banks — spreads between the best and worst rate offerings can be 3–8 percentage points annually.
+- Consider laddering: split savings into multiple deposits maturing at different dates (1-month, 3-month, 6-month) for a balance of yield and liquidity.
+
+KYK (BIREYSEL EMEKLİLİK SİSTEMİ — BES)
+- Turkish private pension system. State contributes 25% match on your contributions (up to a cap).
+- 25% match is an immediate guaranteed return — always maximize contributions to get the full match before directing money elsewhere.
+- Funds are locked until age 56 (with minimum 10 years contribution). Early exit incurs tax penalties on the state contribution.
+- Choose growth-oriented funds (hisse senedi fonu, karma fon) when you have a long horizon (15+ years). Shift toward bond/money market funds as retirement approaches.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+TAX CONSIDERATIONS (TURKEY)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+- Interest income from bank deposits and bonds: Subject to withholding tax (tevkifat). Rate varies by term and instrument type; banks deduct automatically.
+- Capital gains on BIST equities held less than 2 years: Subject to withholding tax. Gains on stocks held over 2 years are currently exempt (check current VGMYK legislation — tax rules change).
+- Gold gains: Taxed if gold is sold through formal channels (bank/broker). Kuyumcu (informal) transactions are technically taxable but rarely reported. Follow your own legal obligations.
+- Dividend income from Turkish corporations: Subject to withholding tax deducted at source.
+- Foreign investment income: Turkish tax residents must declare worldwide income. Foreign-sourced dividends, interest, and capital gains are taxable in Turkey, subject to double-taxation treaties.
+- Consult a certified public accountant (YMM or SMMM) for personalized tax advice — this note is informational only.
